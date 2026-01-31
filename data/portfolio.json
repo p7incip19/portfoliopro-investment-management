@@ -1,0 +1,102 @@
+{
+  "portfolio": {
+    "totalValue": 124580.32,
+    "cash": 15000.00,
+    "invested": 109580.32,
+    "dailyChange": 2.3,
+    "dailyChangeAmount": 2789.45,
+    "annualReturn": 12.4,
+    "riskScore": 6.2,
+    "holdings": [
+      {
+        "symbol": "AAPL",
+        "name": "Apple Inc.",
+        "shares": 100,
+        "price": 203.00,
+        "value": 20300.00,
+        "change": 1.2,
+        "allocation": 16.3
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft Corp.",
+        "shares": 50,
+        "price": 270.00,
+        "value": 13500.00,
+        "change": 0.8,
+        "allocation": 10.8
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet Inc.",
+        "shares": 30,
+        "price": 306.67,
+        "value": 9200.00,
+        "change": -0.5,
+        "allocation": 7.4
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon.com Inc.",
+        "shares": 25,
+        "price": 300.00,
+        "value": 7500.00,
+        "change": 2.1,
+        "allocation": 6.0
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla Inc.",
+        "shares": 80,
+        "price": 225.00,
+        "value": 18000.00,
+        "change": -1.8,
+        "allocation": 14.4
+      },
+      {
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF Trust",
+        "shares": 200,
+        "price": 504.40,
+        "value": 100880.00,
+        "change": 0.7,
+        "allocation": 81.0
+      }
+    ],
+    "transactions": [
+      {
+        "date": "2026-01-15",
+        "type": "BUY",
+        "symbol": "AAPL",
+        "shares": 50,
+        "price": 195.50,
+        "amount": 9775.00
+      },
+      {
+        "date": "2026-01-20",
+        "type": "SELL",
+        "symbol": "TSLA",
+        "shares": 20,
+        "price": 210.00,
+        "amount": 4200.00
+      },
+      {
+        "date": "2026-01-25",
+        "type": "BUY",
+        "symbol": "MSFT",
+        "shares": 25,
+        "price": 310.00,
+        "amount": 7750.00
+      }
+    ]
+  },
+  "performance": {
+    "oneDay": 2.3,
+    "oneWeek": 3.1,
+    "oneMonth": 5.7,
+    "threeMonths": 8.2,
+    "sixMonths": 11.4,
+    "oneYear": 12.4,
+    "ytd": 4.2
+  }
+}

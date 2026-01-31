@@ -1,0 +1,33 @@
+{
+  "name": "portfoliopro-investment-management",
+  "version": "1.0.0",
+  "description": "A comprehensive investment portfolio management website",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve -s .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "investment",
+    "portfolio",
+    "management",
+    "finance",
+    "dashboard",
+    "analytics"
+  ],
+  "author": "PortfolioPro",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.0"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/portfoliopro-investment-management.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/portfoliopro-investment-management/issues"
+  },
+  "homepage": "https://github.com/yourusername/portfoliopro-investment-management#readme"
+}

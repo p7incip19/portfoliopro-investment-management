@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PortfolioPro - Investment Portfolio Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">PortfolioPro</div>
+            <ul class="nav-links">
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+                <li><a href="#settings">Settings</a></li>
+                <li><a href="#login" class="btn-login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Take Control of Your Investments</h1>
+                <p>PortfolioPro helps you track, analyze, and optimize your investment portfolio with powerful analytics and intuitive tools.</p>
+                <button class="cta-button">Get Started</button>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <h2>Powerful Features</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <h3>Real-time Tracking</h3>
+                        <p>Monitor your investments in real-time with live market data feeds.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Performance Analytics</h3>
+                        <p>Detailed charts and metrics to understand your portfolio's performance.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Risk Assessment</h3>
+                        <p>Identify and mitigate risks with our advanced risk analysis tools.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Tax Optimization</h3>
+                        <p>Minimize tax liabilities with our intelligent tax-loss harvesting features.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="dashboard-preview">
+            <div class="container">
+                <h2>Portfolio Dashboard</h2>
+                <div class="dashboard-content">
+                    <div class="portfolio-summary">
+                        <h3>Total Value</h3>
+                        <div class="value">$124,580.32</div>
+                        <div class="change positive">+2.3% today</div>
+                    </div>
+                    <div class="portfolio-chart">
+                        <canvas id="portfolioChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 PortfolioPro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
